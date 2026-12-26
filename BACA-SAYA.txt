@@ -1,0 +1,27 @@
+JAGA MALAM: Plaza Kenanga
+
+CARA MAIN: ekstrak ZIP, lalu klik dua kali index.html (Chrome, Edge, Firefox, atau Safari).
+
+KONTROL (mouse / sentuh: klik benda di pos atau tombol di bawah)
+  A / D atau panah  menoleh (bisa juga geser layar)
+  C                 kamera (angka 1-8 memilih kamera)
+  Q                 pintu besi
+  Z / X             ventilasi kiri / kanan
+  F (tahan)         senter
+  E (tahan)         alarm
+  R                 reboot
+  S                 sembunyi / keluar dari bawah meja
+  Spasi             putar engkol darurat
+  P / Esc           jeda
+
+KASET PAK DARTO (bocoran ringan)
+  Mulai pukul 01.00, satu kaset muncul di salah satu kamera. Klik kasetnya.
+  Kumpulkan enam untuk ending rahasia. Malam yang sudah dibuka bisa diulang
+  lewat menu "Pilih Malam".
+
+FILE TAMBAHAN
+  js/lang.js  berisi semua teks Bahasa Indonesia dan English.
+  js/voice.js suara Pak Darto (dibuat dengan model TTS Piper).
+  js/horror.js wajah, sosok, tekstur, dan pencahayaan horor.
+
+SENTER: arahkan kursor (atau sentuh layar) untuk menggeser sorotnya.

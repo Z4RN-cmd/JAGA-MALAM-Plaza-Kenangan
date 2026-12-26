@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>JAGA MALAM: Plaza Kenanga</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="view"></canvas>
+
+<div id="hud" class="hidden">
+  <div class="box"><b id="h-time"></b><span id="h-night"></span></div>
+  <div class="box right">
+    <span id="h-power"></span>
+    <div class="bar"><i id="h-bar"></i></div>
+    <span id="h-use"></span>
+  </div>
+  <button id="b-pause">II</button>
+</div>
+
+<div id="controls" class="hidden">
+  <button data-c="left" id="c-left"></button>
+  <button data-c="door" id="c-door"></button>
+  <button data-c="light" id="c-light"></button>
+  <button data-c="ventL" id="c-ventL"></button>
+  <button data-c="cam" id="c-cam"></button>
+  <button data-c="ventR" id="c-ventR"></button>
+  <button data-c="alarm" id="c-alarm"></button>
+  <button data-c="reboot" id="c-reboot"></button>
+  <button data-c="hide" id="c-hide"></button>
+  <button data-c="right" id="c-right"></button>
+</div>
+
+<div id="cam" class="hidden">
+  <div class="cam-main">
+    <div class="cam-screen">
+      <canvas id="camc" width="960" height="540"></canvas>
+      <div id="cam-name"></div>
+    </div>
+    <div class="cam-side">
+      <div id="map"></div>
+      <button id="b-speaker"></button>
+    </div>
+  </div>
+</div>
+
+<div id="cue"></div>
+<div id="subtitle" class="hidden"><p id="sub-text"></p><button id="b-skip"></button></div>
+<div id="tut" class="hidden"><p id="tut-text"></p><button id="b-tut"></button></div>
+<div id="phone" class="hidden"><span id="ph-text"></span><button id="b-answer"></button><button id="b-ignore"></button></div>
+<div id="crank" class="hidden">
+  <h2 id="cr-title"></h2>
+  <p id="cr-info"></p>
+  <button id="b-crank"></button>
+</div>
+
+<div id="screen" class="hidden"></div>
+<canvas id="scare" class="hidden"></canvas>
+
+<!-- Urutan skrip penting: tanpa ES modules agar bisa dibuka dari file:// -->
+<script src="js/state.js"></script>
+<script src="js/lang.js"></script>
+<script src="js/save.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/office.js"></script>
+<script src="js/cameras.js"></script>
+<script src="js/horror.js"></script>
+<script src="js/voice.js"></script>
+<script src="js/enemies.js"></script>
+<script src="js/nights.js"></script>
+<script src="js/custom.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
